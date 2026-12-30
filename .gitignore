@@ -28,3 +28,18 @@ Thumbs.db
 *.njsproj
 *.sln
 *.sw?
+
+# Security hygiene
+.env.local
+*.pem
+*.db
+*.db-wal
+*.db-shm
+data/
+backups/
+picnic_session.json
+keep_token.json
+
+# Local AI session notes
+GEMINI.md
+HANDOFF.md
